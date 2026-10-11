@@ -1,6 +1,6 @@
 # Hi! 👋 I'm Tosania
 
-I am an undergraduate student majoring in Automation at **Harbin Institute of Technology, Weihai**.My primary interests lie in the intersection of artificial intelligence and robotics.
+I am a senior student from Harbin Institute of technology. I am currently carrying out my master's degree at the school of intelligent science, Nanjing University. My direction is embodied intelligence.My primary interests lie in the intersection of artificial intelligence and robotics.
 
 Connect with me
 
